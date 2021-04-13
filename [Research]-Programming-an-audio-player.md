@@ -1,4 +1,3 @@
-# How to program an audio player?
 ## Audio manipulation
 For our project, we've got to create an audio player and we've chosen Python3 as our programming language for it.
 The problem is that we have to choose the way we will manipulate the sound and mainly the module we will use for that.
