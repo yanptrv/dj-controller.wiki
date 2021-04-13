@@ -12,7 +12,8 @@ Well yes and no, first of all we can't directly write on the Arduino with Python
 I didn't find a lot of methods but I came down to two: 
 - [pyfrimata](https://pypi.org/project/pyFirmata/)
 - [serial communication](https://create.arduino.cc/projecthub/ansh2919/serial-communication-between-python-and-arduino-e7cce0)
- But which one is better you might ask? Well after a lot of research I found out that PyFrimata is not that good overall since it doesn't support a lot of functions and in order to run it you need to use a library directly on the Arduino (which fills up the Arduino and doesn't let you program it), so I guess it won't be this.
+### But which one is better you might ask?
+Well after a lot of research I found out that PyFrimata is not that good overall since it doesn't support a lot of functions and in order to run it you need to use a library directly on the Arduino (which fills up the Arduino and doesn't let you program it), so I guess it won't be this.
 
 ## Serial Communication
 Wow we are finally getting to the real deal, well basically one of the basic things you learn with Arduino is the fact that it use a Serial communication to display your code in the IDE. This communication can not only be used in the IDE but outside of it, by importing a simple serial and time library in Python you can establish communication with the Arduino. Basically whatever you serial print with the Arduino can be gathered by Python.
