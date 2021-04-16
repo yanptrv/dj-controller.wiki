@@ -5,14 +5,15 @@ There are several choices:
 * native player - depends on the system installed audio players which is a big problem
 * [playsound](https://pypi.org/project/playsound/) module - can play .mp3 and .wave files which is not enough
 * [pydub](https://pypi.org/project/pydub/) - simple, high level, but depends on PyAudio and ffmpeg and has different commands for different file types which makes new problems
-* snack sound kit - depends on [Tkinter](https://pythonbasics.org/tkinter/) which is a GUI module and we will need a GUI to make the player so that's a plus
+* snack sound kit - depends on [Tkinter](https://pythonbasics.org/tkinter/) which is a GUI module and we will need a GUI to make the player so that's a plus but doesn't have good documentation and enough examples which will make it harder to work with
 * [audioplayer](https://pypi.org/project/audioplayer/) module - on first glance looks like it has everything needed, but supports only 3 to 4 file formats
+* [PyGame.mixer](https://www.pygame.org/docs/ref/mixer.html) - PyGame module for loading and playing sounds. A little bit complex, but has good documentation, enough examples, and many possibilities. Depends on [PyGame](https://pypi.org/project/pygame/) which is a GUI module.
 
 ## Graphical Interface
 There is another problem - how will we make the GUI?
 I'm hesitating between two variants (modules):
-* [Tkinter](https://pythonbasics.org/tkinter/) - which we mentioned earlier
-* [PyGame](https://pypi.org/project/pygame/) - module for game making in python, might be overkill in our situation
+* [Tkinter](https://pythonbasics.org/tkinter/) - which we mentioned earlier, doesn't have good documentation
+* [PyGame](https://pypi.org/project/pygame/) - which we mentioned too. A module for game making in python, has its own sound manipulation modules and a good documentation
 
 ## Conslusion
-In conclusion, I think it will be most easy and optimal to use snack sound kit because it looks simple enough and has support for 8 audio file formats and [Tkinter](https://pythonbasics.org/tkinter/) because it's enough for what we need and snack is made to work with it easily.
+In conclusion, I think it will be most easy and optimal to use [PyGame](https://pypi.org/project/pygame/) because it looks simple enough, it is described well in the documentation, and has its own sound modules.
