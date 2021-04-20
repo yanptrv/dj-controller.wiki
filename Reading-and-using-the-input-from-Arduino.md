@@ -7,7 +7,7 @@ We are using these two:
 
 ## How do I use that output?
 Now you have a potentiometer that outputs numbers between 0 and 100 what to do with it? Simple you use it in a function as we previously said can be used in a volume controller. But that volume controller is in Python so you need to send that data from the Arduino to the Python code 
-with (serial communication)[https://github.com/krispetrov/dj-controller/wiki/%5BResearch%5D-Connecting-Arduino-with-Python/_edit]
+with [[Serial Communication|Connecting-Arduino-with-Python]]
 
 ## How to program that output in Python?
 After you've established the communication you will need to get that information from the Serial.print and you do that with board.readline().decode('ISO-8859-1').strip(). This is a command that reads the output of the Arduino and decodes it to a readable format, whic I found ISO to be working for me and strip it of symbols. That command should convert the output of the potentiometer to a string and with that string you can do whatever you want. For example you can use it in an terminal command which the code sends and control your Linux master volume.
