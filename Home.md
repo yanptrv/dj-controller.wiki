@@ -1,4 +1,4 @@
-# Welcome to the DJ controller wiki!
+# Welcome to the DJCONwiki!
 
 ### Check out our Research:
 
