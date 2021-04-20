@@ -10,6 +10,12 @@ You will need:
 Before you start, it's also heavily recommended to update all your packages in order to have a clean, troubleless install.
 
 ## Audio player dependencies
-* `sudo apt-get install python3-tk`
-* `sudo apt-get install python3-tksnack`
-* `pip install -r requirements.txt`
+```
+$ sudo apt-get install python3-tk
+```
+```
+$ sudo apt-get install python3-tksnack
+```
+```
+$ pip install -r requirements.txt
+```
