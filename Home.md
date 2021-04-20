@@ -1,4 +1,4 @@
-# Welcome to the DJCONwiki!
+# Welcome to the DJCON wiki!
 
 ### Check out our Research:
 
