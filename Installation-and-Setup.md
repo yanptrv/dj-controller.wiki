@@ -1,6 +1,6 @@
 This guide will take you through the process of installing and using our audio player on Linux PCs and making your own hardware controller for it (optional).
 
-### Prerequisites
+## Prerequisites
 
 You will need:
 - A PC/Laptop with installed Linux
