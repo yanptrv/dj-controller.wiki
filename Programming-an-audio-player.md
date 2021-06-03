@@ -17,5 +17,5 @@ I'm hesitating between two variants (modules):
 * [PyGame](https://pypi.org/project/pygame/) - which we mentioned too. A module for game making in python that has its own sound manipulation modules and a good documentation
 
 ## Conslusion
-After some experimenting, I found that only one sound manipulation module will not do the work. So I chose [PyGame.mixer](https://www.pygame.org/docs/ref/mixer.html) and [Python-VLC](https://pypi.org/project/python-vlc/) because they turned out to be the only ones that have the needed functionalities.
+After some experimenting, I found that the only sound manipulation module that has all the functionality we need and can play multiple songs at a time is [Python-VLC](https://pypi.org/project/python-vlc/).
 For GUI I chose [Tkinter](https://pythonbasics.org/tkinter/) because it is easier to use than [PyGame](https://pypi.org/project/pygame/) in my opinion.
